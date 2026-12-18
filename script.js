@@ -1,7 +1,7 @@
 {
 /* ====== À MODIFIER : vos infos ====== */
 const CONFIG = {
-  whatsapp: "21652036076",           // numéro WhatsApp sans + ni espaces (216 = Tunisie)
+  whatsapp: "21656133274",           // numéro WhatsApp sans + ni espaces (216 = Tunisie)
   devise: "DT",
   // horaires : 0 = dimanche … 6 = samedi ; [ouverture, fermeture] en heures
   horaires: {0:[11,22],1:[11,22],2:[11,22],3:[11,22],4:[11,22],5:[11,22],6:[11,22]}
