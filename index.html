@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Chef Mejai – Zarzis</title>
+<meta name="claude:search" content="Site vitrine d'un restaurant de poissons et de cuisine tunisienne. On y consulte la carte par catégorie, on voit des photos des plats, on compose une commande envoyée par WhatsApp et on réserve une table. Look bleu et blanc aux accents dorés, grande photo de poissons grillés.">
+<meta name="description" content="Top Chef Zarzis – cuisine tunisienne et méditerranéenne, poissons frais, couscous, commandes et réservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a href="#accueil" class="logo"><img src="img/logo.jpg" alt="" width="40" height="40">Top Chef <span>Mejai</span></a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#carte">Carte</a>
+    <a href="#galerie">Photos</a>
+    <a href="#apropos">À propos</a>
+    <a href="#reserver">Réserver</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="accueil">
+  <div class="hero-text">
+    <p class="status" id="status">Horaires…</p>
+    <h1>Le goût de la mer, cuisiné à Zarzis</h1>
+    <p class="lead">Poissons du jour et crevettes royales grillés, makarouna, couscous au poisson et bricks croustillantes. Sur place, à emporter ou livré chez vous.</p>
+    <div class="cta">
+      <a href="#carte" class="btn">Voir la carte</a>
+      <a href="#reserver" class="btn ghost">Réserver une table</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <img src="img/poissons.jpg" alt="Poissons grillés et crevettes royales, citron et salade" class="hero-photo">
+    <svg class="waves" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q50 0 100 30 T200 30 T300 30 T400 30 V60 H0Z" fill="currentColor"/></svg>
+  </div>
+</section>
+
+<section class="band gallery-band" id="galerie">
+  <div class="wrap">
+    <h2>Dans nos assiettes</h2>
+    <div class="gallery">
+      <figure><img src="img/crevettes.jpg" alt="Crevettes royales grillées" loading="lazy"><figcaption>Crevettes royales grillées</figcaption></figure>
+      <figure><img src="img/cuisine.jpg" alt="Le chef prépare la makarouna sauce rouge" loading="lazy"><figcaption>Makarouna préparée au feu</figcaption></figure>
+      <figure><img src="img/poissons.jpg" alt="Loups grillés au citron" loading="lazy"><figcaption>Poisson du jour grillé</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="carte">
+  <div class="wrap">
+    <h2>Notre carte</h2>
+    <p class="note">Plats et prix d'exemple – à remplacer par votre vraie carte dans <code>script.js</code>.</p>
+    <div class="filters" id="filters" role="tablist"></div>
+    <div class="menu" id="menu"></div>
+  </div>
+</section>
+
+<aside class="cart" id="cart" aria-live="polite">
+  <div class="cart-head">
+    <strong>Ma commande</strong>
+    <span id="cart-total">0,000 DT</span>
+  </div>
+  <ul id="cart-list"></ul>
+  <div class="cart-actions">
+    <button class="btn small ghost" id="cart-clear">Vider</button>
+    <a class="btn small" id="cart-send" href="#" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+  </div>
+</aside>
+
+<section class="band alt" id="apropos">
+  <div class="wrap split">
+    <div>
+      <div class="about-pics">
+        <img src="img/logo.jpg" alt="Enseigne Top Chef Mejai" loading="lazy">
+        <img src="img/chef.jpg" alt="Le chef au comptoir de Top Chef Mejai" loading="lazy">
+      </div>
+      <h2>Une cuisine de chez nous</h2>
+      <p>Chez Top Chef Mejai, le poisson arrive chaque matin du port. Nos recettes viennent du sud tunisien : harissa maison, huile d'olive de Zarzis et épices fraîchement moulues.</p>
+      <p>Que ce soit pour un déjeuner rapide, un repas en famille ou un plateau pour vos fêtes, on cuisine tout à la commande.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Poisson du jour</b><span>arrivage du port chaque matin</span></li>
+      <li><b>Fait maison</b><span>harissa, pain tabouna, pâtisseries</span></li>
+      <li><b>Livraison</b><span>dans tout Zarzis</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="reserver">
+  <div class="wrap split">
+    <div>
+      <h2>Réserver une table</h2>
+      <p>Remplissez le formulaire : votre demande s'ouvre directement dans WhatsApp, prête à envoyer.</p>
+    </div>
+    <form id="resa" class="form">
+      <label>Nom<input id="r-nom" required autocomplete="name"></label>
+      <label>Téléphone<input id="r-tel" type="tel" required autocomplete="tel"></label>
+      <div class="row">
+        <label>Date<input id="r-date" type="date" required></label>
+        <label>Heure<input id="r-heure" type="time" required></label>
+      </div>
+      <label>Nombre de personnes<input id="r-pers" type="number" min="1" max="40" value="2" required></label>
+      <label>Message<textarea id="r-msg" rows="3" placeholder="Anniversaire, allergies…"></textarea></label>
+      <button class="btn" type="submit">Préparer la réservation</button>
+      <p class="resa-out" id="resa-out"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot" id="contact">
+  <div class="wrap grid3">
+    <div>
+      <h3>Top Chef Mejai</h3>
+      <p>Zarzis, Médenine, Tunisie<br><span class="note">Adresse exacte à compléter</span></p>
+    </div>
+    <div>
+      <h3>Horaires</h3>
+      <ul id="hours"></ul>
+    </div>
+    <div>
+      <h3>Nous suivre</h3>
+      <p><a href="https://www.instagram.com/top_chef_zarzis/" target="_blank" rel="noopener">Instagram @top_chef_zarzis</a></p>
+      <p>WhatsApp : <span id="phone-text"></span></p>
+      <p>Téléphone : <a href="tel:+21656133274">+216 56 133 274</a></p>
+    </div>
+  </div>
+  <p class="copy">© <span id="year"></span> Top Chef Mejai – Zarzis</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
